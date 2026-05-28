@@ -1,0 +1,4 @@
+Human(Socrates) => Mortal(Socrates)
+Human(John) => Mortal(John)
+Parent(John,Mary) => Father(John,Mary)
+Parent(Mary,Sam) => Mother(Mary,Sam)

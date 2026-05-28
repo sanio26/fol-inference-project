@@ -1,0 +1,4 @@
+Human(Socrates)
+Human(John)
+Parent(John,Mary)
+Parent(Mary,Sam)
